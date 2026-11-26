@@ -1,4 +1,4 @@
-# Steele-IT: Author-it practical test
+# Steele-IT
 
 A small full-stack app that models Author-it's reuse-based content. Topics hold the content. Books hold an ordered, indented list of **references** to topics, never copies, so one topic can appear in many books, or several times in one book, and editing it once updates them all.
 
